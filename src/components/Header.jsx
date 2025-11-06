@@ -33,7 +33,7 @@ const Header = () => {
                     />
                 </div>
 
-                <button className="ml-auto px-4 bg-[#00B207] text-white rounded-md h-full">
+                <button className="ml-auto px-4 bg-[#00B207] text-white rounded-md h-full cursor-pointer">
                     Submit
                 </button>
             </div>
